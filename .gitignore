@@ -1,0 +1,12 @@
+# Compiled files
+*.out
+*.vvp
+
+# Waveform files
+*.vcd
+
+# GTKWave save files
+*.gtkw
+
+# OS junk
+.DS_Store
