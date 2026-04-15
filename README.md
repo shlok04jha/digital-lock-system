@@ -39,3 +39,4 @@ vvp lock_tb
 gtkwave digital_lock.vcd
 # digital-lock-system
 # digital-lock-system
+# digital-lock-system
