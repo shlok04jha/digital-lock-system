@@ -37,3 +37,4 @@ Default password: **1-2-3-4**
 iverilog -o lock_tb src/digital_lock_system.v tb/tb_digital_lock.v
 vvp lock_tb
 gtkwave digital_lock.vcd
+# digital-lock-system
